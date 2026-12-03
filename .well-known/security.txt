@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+# Vulnerability Disclosure Practices for kevinlocke.name (RFC 9116)
+Canonical: https://kevinlocke.name/.well-known/security.txt
+Contact: mailto:kevin@kevinlocke.name
+Encryption: openpgp4fpr:e98c0d0d7cd68d7dddcf7034498a12a1584ea6f9
+Encryption: https://kevinlocke.name/pgpkey-498A12A1584EA6F9.asc
+Expires: 2027-07-05T00:00:00z
+Preferred-Languages: en
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEEuE91SDkKG+tPgu0+x4YtlQTzdcFAmruTroACgkQ+x4YtlQT
+zdc5PhAAuEWgN0wjXzOu5V7S+ytNLqdQLcZF1qzaBwE1BGvdS3jeM5r3URSm6c/5
+9OvXjezuLpi4v6b4orb+S2wBf1snUDwyU9sAyr/Djp4Q38vXMTem9OI4h0DmHL8y
+JCqv+Wbpixn/sa1hzB3sykRK1MS0FJ0Z+wF8ATsMRB6svITRzVZV5KSN4VO8iLXG
+eq7oTBG7wUO/weIcg1lkkZa3dsaSxpXW+gz8/xwbJC0PHquKjtRdmxbpvx69UOXj
+dVknrMwnh8ylBe9a1mcDwVANNuL0gx6P2EGRztf8qjGX/DbakRtFV7cSq7L5b5cO
+sjjPhMgy2qrLv0TS8xiFjngLzd1Wc7e3m3PSEfFR4phQw0TMeafccIZYU5YzX53O
+EMPpZoYKCp+uhXANuZ3Snj4oRCmYAMux6YbpLIq8oB38TH2clwAuwGuHCNA07CAW
+X3xU9m4q5YzcAUfGxj3d+sfk9aJ76kWxq8y2kikS8wS/ji5bIbcWHXboViJ+mIpx
+v5S3X6Zt58vA+jDr+6FkNsJa4Nihqi/zfkbb34do8Hxee7NS/glR+NsMvda7Mpra
+XFTq4PG4DTlirwxGiOWk1+GAVEGbhPciAZbCOtJQcZlZvKpvZsfFtCWikTysPcWW
+CfbPrBJWQyEt83Dl5aVcfwYY7V/hlKTYeSGRMDWam88pue2MMMs=
+=pfbw
+-----END PGP SIGNATURE-----
